@@ -25,6 +25,10 @@ from argparse import ArgumentParser
 from pathlib import Path
 
 
+__version__ = "1.0"
+
+
+
 def check_supported_python_version():
     if sys.version_info < (3, 6):
         exit(f"Unsupported Python version must be version 3.6 or above")
@@ -94,6 +98,13 @@ def create_parser():
         "--storage-directory",
         required=True,
         help="Storage directory holding stats/summary.json file.",
+    )
+    parser.add_argument(
+        "-v",
+        "--version",
+        action="version",
+        version=f"%(prog)s {__version__}",
+        help="Show program's version number and exit.",
     )
     return parser.parse_args()
 

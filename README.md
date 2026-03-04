@@ -22,6 +22,7 @@ To run the script, you need to provide the path to the `iceberg-ht1` storage dir
 ### Arguments
 
 - `-s, --storage-directory`: **(Required)** The path to the `iceberg-ht1` storage directory. This directory should contain the `stats/summary.json` file.
+- `-v, --version`: Show program's version number and exit.
 
 ## Output
 
